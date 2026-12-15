@@ -1,0 +1,41 @@
+Third-Party Notices for Panel Designer
+
+The licences below apply to their respective third-party components.
+Read this file alongside dependencies.md and the files in fonts/ and upstream/.
+
+Browser bundle
+  dependencies.md lists npm packages in the build and includes the licence
+  texts that ship with their packages. The npm distribution of
+  @react-three/fiber 9.7.0 omits its licence file. The MIT text from the
+  matching upstream release is included in upstream/react-three-fiber.txt.
+  https://github.com/pmndrs/react-three-fiber/blob/v9.7.0/LICENSE
+
+Clipper and JSBN
+  Clipper © 2010–2017 Angus Johnson. JavaScript port by Timo.
+  The Boost Software License 1.0 is in upstream/clipper-boost.txt.
+  Clipper includes JSBN by Tom Wu. Its licence is in upstream/clipper-jsbn.txt.
+  The JSBN notice is reproduced from the upstream notice retained in Forge.
+  https://github.com/boostorg/boost/blob/master/LICENSE_1_0.txt
+  https://github.com/digitalbazaar/forge/blob/main/lib/jsbn.js
+
+PDF.js and the PDF worker
+  PDF.js © Mozilla Foundation and contributors, Apache License 2.0.
+  The full licence and the PDF.js auxiliary notices from the npm package
+  are in pdfjs/. The worker retains its upstream licence header.
+  https://github.com/mozilla/pdf.js
+
+WOFF2 decoder
+  The wawoff2 package contains a compiled WOFF2 decoder. Its MIT licence
+  and the notices for the bundled Brotli code and Emscripten runtime are
+  in woff2/ and upstream/. The decoder build details are at:
+  https://github.com/fontello/wawoff2/blob/master/src/Dockerfile
+  https://github.com/google/brotli/blob/533843e3546cd24c8344eaa899c6b0b681c8d222/LICENSE
+  https://github.com/emscripten-core/emscripten/blob/2.0.34/LICENSE
+
+Vite and Tailwind CSS
+  The app includes code and styles from the Vite template and Tailwind CSS.
+  Their MIT notices are in vite.txt and tailwindcss.txt.
+
+Fonts
+  See fonts/README.txt for the list of fonts, copyright notices and
+  corresponding SIL Open Font License or Apache License texts.

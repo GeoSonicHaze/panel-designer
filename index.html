@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Design Eurorack 3U and 1U Intellijel front panels and export manufacturing files with a free browser editor.">
+  <title>Panel Designer · v0.7 Public Beta</title>
+  <link rel="icon" href="./app/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="masthead wrap">
+    <a class="wordmark" href="./">Panel Designer</a>
+    <span>v0.7 Public Beta</span>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <p class="eyebrow">EURORACK 3U / 1U INTELLIJEL · FR-4</p>
+      <h1 id="title">Design your own<br>Eurorack panel</h1>
+      <p class="intro">Lay out your holes, add labels and artwork, preview the result in 3D, and export files for fabrication. Free to use with no account required.</p>
+      <div class="actions">
+        <a class="button primary" href="./app/">Open editor</a>
+        <a class="button" href="./downloads/panel-designer-v0.7-public-beta.zip" download>Download standalone · ZIP</a>
+      </div>
+      <p class="detail">Tested in desktop Google Chrome. Other browsers haven’t been tested for this release. The standalone edition also runs offline.</p>
+    </section>
+    <figure class="frame"><img src="./screenshots/Interface%20screenshot.png" alt="A Eurorack front panel being laid out in Panel Designer"></figure>
+
+    <section class="section" aria-labelledby="start">
+      <h2 id="start">Start with what you have</h2>
+      <div class="grid">
+        <div><h3>A photo or PDF</h3><p>Take a straight-on photo of the panel or import a PDF drawing. Set the real dimensions and mark the hole centres so components can snap to them.</p></div>
+        <div><h3>Gerber and Excellon</h3><p>Import a fabrication ZIP or select the outline and drill files individually. Use the detected outline, holes, slots, and cutouts as a reference for your layout.</p></div>
+        <div><h3>A blank panel</h3><p>Place holes for jacks, knobs, and switches. Set custom dimensions for a display opening or any other cutout.</p></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="design">
+      <div class="showcase">
+        <div>
+          <h2 id="design">Make it yours and preview the result</h2>
+          <p>Add silkscreen artwork, raised copper under the solder mask, light windows, or exposed metal with an ENIG or HASL finish. Rotate the panel in <strong>3D Preview</strong> or inspect its fabrication layers in <strong>KiCad</strong> view.</p>
+          <p><strong>Check</strong> helps you spot overlapping cutouts, labels hidden under nuts, and gaps that are too narrow for fabrication.</p>
+        </div>
+        <figure class="frame"><img src="./screenshots/3d%20preview%20screenshot.png" alt="A Eurorack module panel in 3D Preview" loading="lazy"></figure>
+      </div>
+      <div class="pair">
+        <figure class="frame"><img src="./screenshots/Zaglushka.png" alt="Layout of the Bleep Blop Techno blank panel" loading="lazy"><figcaption>Blank panel in the editor</figcaption></figure>
+        <figure class="frame"><img src="./screenshots/Zaglushka%203D.png" alt="The Bleep Blop Techno blank panel in 3D" loading="lazy"><figcaption>The same panel in 3D</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Project files and typography">
+      <div class="showcase project-tools">
+        <div><h2>Save your project and pick up later</h2><p>Use <strong>Save</strong> to keep an editable <code>.json</code> project. Use <strong>Open</strong> when you’re ready to continue working on your layout.</p></div>
+        <div><h2>Use your own fonts</h2><p>Import a <code>.ttf</code>, <code>.otf</code>, <code>.woff</code>, or <code>.woff2</code> font and apply it to your panel labels.</p></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="export">
+      <h2 id="export">Export files for fabrication or the workshop</h2>
+      <dl class="formats">
+        <div><dt>Gerber + Drill</dt><dd>Fabrication layers, an outline, and drill data for ordering an FR-4 panel. Inspect the files in KiCad’s Gerber viewer or another Gerber viewer.</dd></div>
+        <div><dt>SVG</dt><dd>A vector view of the panel with separate cutting outlines for Inkscape or Illustrator.</dd></div>
+        <div><dt>DXF</dt><dd>Panel outline, holes, and cutouts for use in CAD software.</dd></div>
+        <div><dt>PDF</dt><dd>A 1:1 drilling template. Choose Actual size when printing.</dd></div>
+      </dl>
+      <aside class="note"><strong>Before you order</strong><p>Check the panel dimensions, hole positions, and how your parts fit. In the export ZIP, <code>README.txt</code> contains fabrication notes and <code>BEFORE-YOU-ORDER.txt</code> walks you through the order settings.</p></aside>
+    </section>
+
+    <section class="section" aria-labelledby="beta">
+      <h2 id="beta">What’s next</h2>
+      <p>The beta supports fabrication of FR-4 panels in 3U Eurorack and 1U Intellijel. Other formats are still in development, and aluminium panels are planned.</p>
+      <div class="actions">
+        <a class="button" href="https://tally.so/r/X5DbRY">Send feedback</a>
+        <a class="button" href="https://boosty.to/geosonichaze/donate">Support the project</a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>Panel Designer</span><span>GeoSonicHaze</span></footer>
+</body>
+</html>

@@ -1,0 +1,34 @@
+Panel Designer — end-user licence
+Copyright (c) 2026 Yuriy Skriabin (GeoSonicHaze). All rights reserved.
+
+Use of the editor
+
+You may use Panel Designer free of charge online and download and keep
+copies of the standalone edition for your own personal or commercial use.
+You may share links to the official editor and download page. Permission
+from the copyright holder is required to redistribute, rehost, sublicense
+or sell the editor or its code, except where applicable law or a separate
+licence gives you that right.
+
+Your projects and exports
+
+You retain the rights you hold in the designs and materials you use.
+Panel Designer claims no ownership of your projects or exports. You may
+use, share and send your exports to a manufacturer, and make and sell
+panels from your designs, subject to any rights in material you include.
+
+Third-party components and earlier versions
+
+Third-party libraries, fonts and other components remain available under
+their respective licences. See the accompanying Third-Party Notices.
+These terms apply to versions distributed with this licence. Rights in
+copies previously received under another licence remain in effect.
+
+Manufacturing and warranty
+
+Before ordering, verify your dimensions, fit and fabrication files, and
+confirm the manufacturing options with your fabricator. Panel Designer
+is provided as is, without warranties to the extent permitted by law.
+To that same extent, the copyright holder is not liable for losses
+arising from use of the editor, including fabrication errors or costs.
+Statutory rights that cannot be waived remain in effect.

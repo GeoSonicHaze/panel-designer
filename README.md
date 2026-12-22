@@ -4,6 +4,8 @@ Panel Designer is a free online Eurorack front panel editor. Design a custom FR-
 
 **[Open the editor](https://geosonichaze.github.io/panel-designer/app/)** · **[Download standalone ZIP](https://geosonichaze.github.io/panel-designer/downloads/panel-designer-v0.7.2-public-beta.zip)** · [Project page](https://geosonichaze.github.io/panel-designer/)
 
+[♡ Support development on Boosty](https://boosty.to/geosonichaze/donate) · If Panel Designer helped you, a tip of any size helps fund prototype panels.
+
 Tested in desktop Google Chrome. Other browsers haven’t been tested for this release. For offline use, extract the ZIP and open **Panel Designer.html**.
 
 ![Panel Designer workspace](screenshots/Interface%20screenshot.png)

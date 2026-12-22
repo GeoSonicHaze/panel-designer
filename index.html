@@ -4,8 +4,46 @@
   <meta charset="utf-8">
   <meta name="google-site-verification" content="Q3NXedJmRtTRUKkpglqmbt7YaccYB41aj0cfU3hV2fQ" />
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Design Eurorack and custom-size FR-4 front panels and export manufacturing files with a free browser editor.">
-  <title>Panel Designer · v0.7.1 Public Beta</title>
+  <title>Free Eurorack Panel Designer | Online Front Panel Editor</title>
+  <meta name="description" content="Design Eurorack front panels online for free. Start with a photo, PDF or Gerber files, check your layout in 3D and export PCB manufacturing files.">
+  <link rel="canonical" href="https://geosonichaze.github.io/panel-designer/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Panel Designer">
+  <meta property="og:title" content="Free Eurorack Panel Designer | Online Front Panel Editor">
+  <meta property="og:description" content="Design Eurorack front panels online for free. Start with a photo, PDF or Gerber files, check your layout in 3D and export PCB manufacturing files.">
+  <meta property="og:url" content="https://geosonichaze.github.io/panel-designer/">
+  <meta property="og:image" content="https://geosonichaze.github.io/panel-designer/screenshots/Interface%20screenshot.png">
+  <meta property="og:image:alt" content="Eurorack front panel layout with controls and mounting holes in Panel Designer">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="911">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free Eurorack Panel Designer | Online Front Panel Editor">
+  <meta name="twitter:description" content="Design Eurorack front panels online for free. Start with a photo, PDF or Gerber files, check your layout in 3D and export PCB manufacturing files.">
+  <meta name="twitter:image" content="https://geosonichaze.github.io/panel-designer/screenshots/Interface%20screenshot.png">
+  <meta name="twitter:image:alt" content="Eurorack front panel layout with controls and mounting holes in Panel Designer">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Panel Designer",
+  "url": "https://geosonichaze.github.io/panel-designer/app/",
+  "description": "Design Eurorack front panels online for free. Start with a photo, PDF or Gerber files, check your layout in 3D and export PCB manufacturing files.",
+  "applicationCategory": "DesignApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "JavaScript enabled. Tested in desktop Google Chrome.",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "GeoSonicHaze"
+  },
+  "screenshot": "https://geosonichaze.github.io/panel-designer/screenshots/Interface%20screenshot.png"
+}
+</script>
   <link rel="icon" href="./app/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./style.css">
 </head>
@@ -17,8 +55,8 @@
   <main class="wrap">
     <section class="hero" aria-labelledby="title">
       <p class="eyebrow">EURORACK / CUSTOM SIZE · FR-4</p>
-      <h1 id="title">Design your own<br>front panel</h1>
-      <p class="intro">Choose a Eurorack format or set your own dimensions. Lay out your holes, add labels and artwork, preview the result in 3D, and export files for fabrication. Free to use with no account required.</p>
+      <h1 id="title">Design your own <br>Eurorack front panel</h1>
+      <p class="intro">Start with 3U Eurorack, 1U Intellijel or a custom size for your DIY audio project. Lay out your holes, add labels and artwork, preview the result in 3D, and export files for fabrication. Free to use with no account required.</p>
       <div class="actions">
         <a class="button primary" href="./app/">Open editor</a>
         <a class="button" href="./downloads/panel-designer-v0.7.1-public-beta.zip" download>Download standalone · ZIP</a>
@@ -73,6 +111,19 @@
         <div><dt>PDF</dt><dd>A 1:1 drilling template. Choose Actual size when printing.</dd></div>
       </dl>
       <aside class="note"><strong>Before you order</strong><p>Check the panel dimensions, hole positions, and how your parts fit. In the export ZIP, <code>README.txt</code> contains fabrication notes and <code>BEFORE-YOU-ORDER.txt</code> walks you through the order settings.</p></aside>
+    </section>
+
+    <section class="section faq" aria-labelledby="faq">
+      <h2 id="faq">Frequently asked questions</h2>
+      <details><summary>How do I design a Eurorack front panel?</summary><p>Choose 3U Eurorack or 1U Intellijel and enter the width in HP. Place the jacks, switches and pots first. Add labels, run <strong>Check</strong> and print a full-size PDF to test the fit before ordering.</p></details>
+      <details><summary>Do I need KiCad to make a PCB front panel?</summary><p>No. The editor generates the Gerber and drill files directly. You can use KiCad Gerber Viewer or another viewer to inspect them before placing an order.</p></details>
+      <details><summary>Can I make a replacement panel from a photo?</summary><p>Yes. Take a straight-on photo, crop it to the panel edges and enter the measured size. Mark the centres of the holes, then use those points to place components. Check distances against the original panel because perspective can shift the apparent positions.</p></details>
+      <details><summary>Can I reuse an existing Gerber layout?</summary><p>Import a fabrication ZIP or select the outline and drill files. Use the detected openings as a reference for your new layout. Check that the outline matches the original panel before adding artwork.</p></details>
+      <details><summary>How do I order a panel from JLCPCB or PCBWay?</summary><p>Choose <strong>Export → Gerber + Drill</strong>. Read <code>BEFORE-YOU-ORDER.txt</code> in the ZIP and review the fabrication notes in <code>README.txt</code>. Upload the ZIP to the PCB manufacturer, compare the preview with your design and confirm the dimensions, thickness, mask colour and finish before paying.</p></details>
+      <details><summary>Can I design a 19-inch rack panel or a 500 Series faceplate?</summary><p>Choose <strong>Custom Size</strong> and enter the actual width and height from your hardware drawing. Add each mounting hole or slot separately. Verify the mounting pattern and clearances for your specific rack.</p></details>
+      <details><summary>Is Panel Designer free?</summary><p>Yes. You can <a href="./app/">open the editor</a>, save projects and export files without creating an account. Manufacturing is a separate order with your chosen supplier.</p></details>
+      <details><summary>Can I work offline?</summary><p>Yes. Download the standalone ZIP above, extract it and open <strong>Panel Designer.html</strong> in desktop Chrome. Save a JSON project to move your design between the browser and the offline editor.</p></details>
+      <details><summary>Can I make an aluminum panel?</summary><p>The current beta focuses on FR-4 PCB panels. You can export DXF geometry for a metal shop to review. A dedicated aluminium workflow for surface finishes and printed graphics is in development.</p></details>
     </section>
 
     <section class="section" aria-labelledby="beta">

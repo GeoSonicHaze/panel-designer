@@ -1,6 +1,6 @@
 # Panel Designer · v0.7.1 Public Beta
 
-Design a custom front panel for your Eurorack module or other DIY audio project, even if you’ve never used KiCad. Panel Designer runs in your browser, works without an account, and processes your designs on your device.
+Panel Designer is a free online Eurorack front panel editor. Design a custom FR-4 panel for your module or DIY audio project without learning KiCad. Panel Designer runs in your browser, works without an account, and processes your designs on your device.
 
 **[Open the editor](https://geosonichaze.github.io/panel-designer/app/)** · **[Download standalone ZIP](https://geosonichaze.github.io/panel-designer/downloads/panel-designer-v0.7.1-public-beta.zip)** · [Project page](https://geosonichaze.github.io/panel-designer/)
 
@@ -18,6 +18,8 @@ Thanks to everyone who asked for custom panel dimensions!
 - Preview custom panels in 3D and export Gerber + Drill, SVG, DXF or a full-scale PDF drilling template.
 
 For rack panels and 500 Series projects, use your hardware drawings to set the exact size and mounting positions. Custom Size starts without preset rail holes on a fresh panel.
+
+[Read the FAQ](https://geosonichaze.github.io/panel-designer/#faq) for tips on replacement panels, custom rack sizes and ordering PCBs.
 
 ## From a reference to your own panel
 

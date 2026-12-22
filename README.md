@@ -1,12 +1,23 @@
-# Panel Designer · v0.7 Public Beta
+# Panel Designer · v0.7.1 Public Beta
 
-Design a custom front panel for your Eurorack module, even if you’ve never used KiCad. Panel Designer runs in your browser, works without an account, and processes your designs on your device.
+Design a custom front panel for your Eurorack module or other DIY audio project, even if you’ve never used KiCad. Panel Designer runs in your browser, works without an account, and processes your designs on your device.
 
-**[Open the editor](https://geosonichaze.github.io/panel-designer/app/)** · **[Download standalone ZIP](https://geosonichaze.github.io/panel-designer/downloads/panel-designer-v0.7-public-beta.zip)** · [Project page](https://geosonichaze.github.io/panel-designer/)
+**[Open the editor](https://geosonichaze.github.io/panel-designer/app/)** · **[Download standalone ZIP](https://geosonichaze.github.io/panel-designer/downloads/panel-designer-v0.7.1-public-beta.zip)** · [Project page](https://geosonichaze.github.io/panel-designer/)
 
 Tested in desktop Google Chrome. Other browsers haven’t been tested for this release. For offline use, extract the ZIP and open **Panel Designer.html**.
 
 ![Panel Designer workspace](screenshots/Interface%20screenshot.png)
+
+## What's new in v0.7.1
+
+Thanks to everyone who asked for custom panel dimensions!
+
+- Choose **Format Standard → Custom Size**. Enter decimal dimensions in millimetres or inches (5 to 2,000 mm per side) and click **Apply**.
+- Swap width and height without rotating the artwork. The canvas automatically fits your panel.
+- Add individual round mounting holes or slots and adjust their dimensions and X/Y positions in millimetres.
+- Preview custom panels in 3D and export Gerber + Drill, SVG, DXF or a full-scale PDF drilling template.
+
+For rack panels and 500 Series projects, use your hardware drawings to set the exact size and mounting positions. Custom Size starts without preset rail holes on a fresh panel.
 
 ## From a reference to your own panel
 
@@ -35,7 +46,7 @@ Tested in desktop Google Chrome. Other browsers haven’t been tested for this r
 
 ## Public beta
 
-This release focuses on **FR-4 panels for 3U Eurorack and 1U Intellijel**. Other formats are in development. Aluminium panels are planned.
+This release focuses on **FR-4 panels for 3U Eurorack and 1U Intellijel**. Custom dimensions are available for other layouts. Aluminium support is in development.
 
 [Report a bug or suggest a feature](https://tally.so/r/X5DbRY) · [Support GeoSonicHaze on Boosty](https://boosty.to/geosonichaze/donate)
 

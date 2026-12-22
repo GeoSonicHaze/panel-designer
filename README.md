@@ -1,12 +1,20 @@
-# Panel Designer · v0.7.1 Public Beta
+# Panel Designer · v0.7.2 Public Beta
 
 Panel Designer is a free online Eurorack front panel editor. Design a custom FR-4 panel for your module or DIY audio project without learning KiCad. Panel Designer runs in your browser, works without an account, and processes your designs on your device.
 
-**[Open the editor](https://geosonichaze.github.io/panel-designer/app/)** · **[Download standalone ZIP](https://geosonichaze.github.io/panel-designer/downloads/panel-designer-v0.7.1-public-beta.zip)** · [Project page](https://geosonichaze.github.io/panel-designer/)
+**[Open the editor](https://geosonichaze.github.io/panel-designer/app/)** · **[Download standalone ZIP](https://geosonichaze.github.io/panel-designer/downloads/panel-designer-v0.7.2-public-beta.zip)** · [Project page](https://geosonichaze.github.io/panel-designer/)
 
 Tested in desktop Google Chrome. Other browsers haven’t been tested for this release. For offline use, extract the ZIP and open **Panel Designer.html**.
 
 ![Panel Designer workspace](screenshots/Interface%20screenshot.png)
+
+## What's new in v0.7.2
+
+- Add individual round mounting holes or slots in every format. Use **Mounting holes → + Round** or **+ Slot**, then set the size and X/Y in the Inspector.
+- On panels with rails, enable **Allow holes in rail space** to place custom cutouts in the top and bottom strips. This setting is saved with the project. **Check** still flags potential interference with the rails.
+- Fixed a move cursor that could stick after deleting an object or switching tools.
+
+For a single centred pair on an 8 HP Eurorack panel, remove the preset holes and add two round holes at X = 20.32 mm. Check the screw positions against your rails, especially if you use fixed threaded strips.
 
 ## What's new in v0.7.1
 

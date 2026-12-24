@@ -1,8 +1,8 @@
 # Panel Designer · v0.7.2 Public Beta
 
-Panel Designer is a free online Eurorack front panel editor. Design a custom FR-4 panel for your module or DIY audio project without learning KiCad. Panel Designer runs in your browser, works without an account, and processes your designs on your device.
+Panel Designer is a free online front panel editor for Eurorack and other modular synths. Design a custom FR-4 panel for your module or DIY audio project without learning KiCad. Panel Designer runs in your browser, works without an account, and processes your designs on your device.
 
-**[Open the editor](https://geosonichaze.github.io/panel-designer/app/)** · **[Download standalone ZIP](https://geosonichaze.github.io/panel-designer/downloads/panel-designer-v0.7.2-public-beta.zip)** · [Project page](https://geosonichaze.github.io/panel-designer/)
+**[Open the editor](https://geosonichaze.github.io/panel-designer/app/)** · **[Download standalone ZIP](https://geosonichaze.github.io/panel-designer/downloads/panel-designer-v0.7.2-public-beta.zip)** · [Project page](https://geosonichaze.github.io/panel-designer/) · [Eurorack HP to mm calculator](https://geosonichaze.github.io/panel-designer/hp-calculator/)
 
 [♡ Support development on Boosty](https://boosty.to/geosonichaze/donate) · If Panel Designer helped you, a tip of any size helps fund prototype panels.
 

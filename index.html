@@ -5,21 +5,21 @@
   <meta name="google-site-verification" content="Q3NXedJmRtTRUKkpglqmbt7YaccYB41aj0cfU3hV2fQ" />
   <meta name="msvalidate.01" content="8011029EA2852D0F760D03AC00951CEF" />
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Free Eurorack Panel Designer | Online Front Panel Editor</title>
-  <meta name="description" content="Design Eurorack front panels online for free. Start with a photo, PDF or Gerber files, check your layout in 3D and export PCB manufacturing files.">
+  <title>Free Eurorack &amp; Modular Synth Panel Designer</title>
+  <meta name="description" content="Design custom Eurorack and modular synth front panels online for free. Import photos, PDFs or Gerber files, preview in 3D and export PCB fabrication files.">
   <link rel="canonical" href="https://geosonichaze.github.io/panel-designer/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Panel Designer">
-  <meta property="og:title" content="Free Eurorack Panel Designer | Online Front Panel Editor">
-  <meta property="og:description" content="Design Eurorack front panels online for free. Start with a photo, PDF or Gerber files, check your layout in 3D and export PCB manufacturing files.">
+  <meta property="og:title" content="Free Eurorack &amp; Modular Synth Panel Designer">
+  <meta property="og:description" content="Design custom Eurorack and modular synth front panels online for free. Import photos, PDFs or Gerber files, preview in 3D and export PCB fabrication files.">
   <meta property="og:url" content="https://geosonichaze.github.io/panel-designer/">
   <meta property="og:image" content="https://geosonichaze.github.io/panel-designer/screenshots/Interface%20screenshot.png">
   <meta property="og:image:alt" content="Eurorack front panel layout with controls and mounting holes in Panel Designer">
   <meta property="og:image:width" content="1920">
   <meta property="og:image:height" content="911">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Free Eurorack Panel Designer | Online Front Panel Editor">
-  <meta name="twitter:description" content="Design Eurorack front panels online for free. Start with a photo, PDF or Gerber files, check your layout in 3D and export PCB manufacturing files.">
+  <meta name="twitter:title" content="Free Eurorack &amp; Modular Synth Panel Designer">
+  <meta name="twitter:description" content="Design custom Eurorack and modular synth front panels online for free. Import photos, PDFs or Gerber files, preview in 3D and export PCB fabrication files.">
   <meta name="twitter:image" content="https://geosonichaze.github.io/panel-designer/screenshots/Interface%20screenshot.png">
   <meta name="twitter:image:alt" content="Eurorack front panel layout with controls and mounting holes in Panel Designer">
   <script type="application/ld+json">
@@ -28,7 +28,7 @@
   "@type": "WebApplication",
   "name": "Panel Designer",
   "url": "https://geosonichaze.github.io/panel-designer/app/",
-  "description": "Design Eurorack front panels online for free. Start with a photo, PDF or Gerber files, check your layout in 3D and export PCB manufacturing files.",
+  "description": "Design custom Eurorack and modular synth front panels online for free. Import photos, PDFs or Gerber files, preview in 3D and export PCB fabrication files.",
   "applicationCategory": "DesignApplication",
   "operatingSystem": "Any",
   "browserRequirements": "JavaScript enabled. Tested in desktop Google Chrome.",
@@ -57,9 +57,10 @@
     <section class="hero" aria-labelledby="title">
       <p class="eyebrow">EURORACK / CUSTOM SIZE · FR-4</p>
       <h1 id="title">Design your own <br>Eurorack front panel</h1>
-      <p class="intro">Start with 3U Eurorack, 1U Intellijel or a custom size for your DIY audio project. Lay out your holes, add labels and artwork, preview the result in 3D, and export files for fabrication. Free to use with no account required.</p>
+      <p class="intro">Design a custom front panel for your modular synth or DIY audio project. Start with 3U Eurorack, 1U Intellijel or your own dimensions. Place holes, add artwork and preview the panel in 3D. Export PCB fabrication files for free, without an account.</p>
       <div class="actions">
         <a class="button primary" href="./app/">Open editor</a>
+        <a class="button" href="./hp-calculator/">HP ↔ mm calculator</a>
         <a class="button" href="./downloads/panel-designer-v0.7.2-public-beta.zip" download>Download standalone · ZIP</a>
       </div>
       <p class="detail">Tested in desktop Google Chrome. Other browsers haven’t been tested for this release. The standalone edition also runs offline.</p>
@@ -120,6 +121,9 @@
     <section class="section faq" aria-labelledby="faq">
       <h2 id="faq">Frequently asked questions</h2>
       <details><summary>How do I design a Eurorack front panel?</summary><p>Choose 3U Eurorack or 1U Intellijel and enter the width in HP. Place the jacks, switches and pots first. Add labels, run <strong>Check</strong> and print a full-size PDF to test the fit before ordering.</p></details>
+      <details><summary>How wide is a Eurorack panel in millimetres?</summary><p>Each HP occupies 5.08 mm of rack space. A 12 HP module takes up 60.96 mm. Use the <a href="./hp-calculator/">Eurorack HP calculator</a> to convert a measured width, compare panel heights and start a layout. Check the finished width against your rails before ordering.</p></details>
+      <details><summary>Can I use Panel Designer for a modular synth outside Eurorack?</summary><p>Yes. Choose <strong>Custom Size</strong> for a DIY synthesizer, desktop enclosure or replacement faceplate. Enter the width and height in millimetres or inches, then place mounting slots and holes from your hardware drawing. Print a 1:1 template and check it against the enclosure.</p></details>
+      <details><summary>How do I keep the holes in place when redesigning a module?</summary><p>Import the panel outline and drill files if you have them. Otherwise, use a measured photo or PDF as a reference. Place controls at the marked centres, then design new labels and graphics around them. Check the positions against the actual PCB before fabrication.</p></details>
       <details><summary>Do I need KiCad to make a PCB front panel?</summary><p>No. The editor generates the Gerber and drill files directly. You can use KiCad Gerber Viewer or another viewer to inspect them before placing an order.</p></details>
       <details><summary>Can I make a replacement panel from a photo?</summary><p>Yes. Take a straight-on photo, crop it to the panel edges and enter the measured size. Mark the centres of the holes, then use those points to place components. Check distances against the original panel because perspective can shift the apparent positions.</p></details>
       <details><summary>Can I reuse an existing Gerber layout?</summary><p>Import a fabrication ZIP or select the outline and drill files. Use the detected openings as a reference for your new layout. Check that the outline matches the original panel before adding artwork.</p></details>

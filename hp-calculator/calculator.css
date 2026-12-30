@@ -16,6 +16,7 @@ fieldset label:has(:checked),button:hover,button[aria-pressed=true] {border-colo
 button,#hint {font-size:.875rem}
 #hint {min-height:2.8em}
 #open:not([href]) {opacity:.5}
+.button[hidden] {display:none}
 .drawing {display:grid;place-content:center;justify-items:center;gap:1rem;padding:1rem;background:radial-gradient(#393325 1px,transparent 1px) 0 0/14px 14px,#191711}
 svg {width:100%;max-width:440px;fill:var(--metal);font:14px monospace}
 output {font:1rem/1.6 monospace;color:#f7d8a6;text-align:center}

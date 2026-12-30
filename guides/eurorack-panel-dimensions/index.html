@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eurorack panel dimensions and hole sizes | Panel Designer</title>
+  <meta name="description" content="Find the width, rail spacing and mounting coordinates for a Eurorack panel. Compare common jack, LED and potentiometer cutouts.">
+  <link rel="canonical" href="https://geosonichaze.github.io/panel-designer/guides/eurorack-panel-dimensions/">
+  <meta property="og:url" content="https://geosonichaze.github.io/panel-designer/guides/eurorack-panel-dimensions/">
+  <meta property="og:title" content="Eurorack panel dimensions and hole sizes">
+  <meta property="og:type" content="article">
+  <meta property="og:description" content="Find the width, rail spacing and mounting coordinates for a Eurorack panel. Compare common jack, LED and potentiometer cutouts.">
+  <meta property="og:image" content="https://geosonichaze.github.io/panel-designer/screenshots/Interface%20screenshot.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../../app/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Eurorack panel dimensions and hole sizes","description":"Find the width, rail spacing and mounting coordinates for a Eurorack panel. Compare common jack, LED and potentiometer cutouts.","url":"https://geosonichaze.github.io/panel-designer/guides/eurorack-panel-dimensions/","author":{"@type":"Person","name":"GeoSonicHaze"}}</script>
+</head>
+<body class="guide">
+  <header class="masthead wrap"><a class="wordmark" href="../../">Panel Designer</a><a href="../../#guides">All guides</a></header>
+  <main class="wrap">
+    <article>
+      <p class="eyebrow">Eurorack / Field guide</p>
+      <h1>Eurorack panel dimensions and hole sizes</h1>
+      <p class="intro">Find the width, rail spacing and mounting coordinates for a Eurorack panel. Compare common jack, LED and potentiometer cutouts.</p>
+      <section class="section">
+        <h2><span>01</span> Pitch and finished width</h2>
+        <p>An HP is 5.08 mm of rack space. A 10 HP panel occupies 50.8 mm. The editor exports that full width unless you choose a custom size. Allow for the neighbouring panels and your supplier’s tolerances before cutting.</p>
+      </section>
+      <section class="section">
+        <h2><span>02</span> Where do the screws go?</h2>
+        <p>For 3U, the editor uses 128.5 mm height and mounting rows 3 mm from each end, 122.5 mm apart. For Intellijel 1U the height is 39.65 mm and the spacing is 33.65 mm. Verify your case against <a href="https://doepfer.de/a100_man/a100m_e.htm">Doepfer’s drawings</a> or the <a href="https://intellijel.com/support/1u-technical-specifications/">Intellijel specification</a>.</p>
+      </section>
+      <section class="section">
+        <h2><span>03</span> Component cutouts</h2>
+        <p>The name on a component can be misleading. A 3.5 mm jack accepts a 3.5 mm plug, but the threaded bushing needs a larger opening. These are Panel Designer starting diameters. Check the exact part drawing and adjust Hole Ø in the Inspector.</p><dl class="formats"><div><dt>3.5 mm jack</dt><dd>6.2 mm</dd></div><div><dt>9 mm pot</dt><dd>7.2 mm</dd></div><div><dt>3 mm / 5 mm LED</dt><dd>3.2 mm / 5.2 mm without a bezel</dd></div><div><dt>Mounting screw</dt><dd>3.2 mm round hole for M3</dd></div></dl>
+      </section>
+      <section class="section">
+        <h2><span>04</span> Leave room behind the panel</h2>
+        <p>A washer can fit on the front while the jack body hits a rail behind it. Check the body, nut, PCB, standoffs and cable clearance. Try the parts against a full-size paper print.</p>
+      </section>
+      <div class="actions"><a class="button primary" href="../../hp-calculator/">Calculate mounting positions →</a></div>
+    </article>
+    <nav class="section" aria-label="Related guides"><h2>More guides</h2>
+      <a class="guide-link" href="../design-a-eurorack-panel/">A first panel in 8 HP ↗</a>
+      <a class="guide-link" href="../order-a-pcb-panel/">Order an FR-4 panel ↗</a>
+      <a class="guide-link" href="../replacement-panel-from-photo/">Replace a panel from a photo ↗</a>
+      <a class="guide-link" href="../aluminium-vs-fr4/">Aluminium vs FR-4 ↗</a>
+      <a class="guide-link" href="../eurorack-panel-templates/">Blank panel templates ↗</a>
+    </nav>
+  </main>
+  <footer class="wrap footer"><a href="../../#privacy">Privacy</a><span>GeoSonicHaze</span></footer>
+  <script async src="../../metrics.js"></script>
+</body>
+</html>

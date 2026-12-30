@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to order a Eurorack PCB panel from JLCPCB | Panel Designer</title>
+  <meta name="description" content="Take a Gerber ZIP from Panel Designer to the JLCPCB preview. Check dimensions, routing, solder mask and metal finish before ordering.">
+  <link rel="canonical" href="https://geosonichaze.github.io/panel-designer/guides/order-a-pcb-panel/">
+  <meta property="og:url" content="https://geosonichaze.github.io/panel-designer/guides/order-a-pcb-panel/">
+  <meta property="og:title" content="How to order a Eurorack PCB panel from JLCPCB">
+  <meta property="og:type" content="article">
+  <meta property="og:description" content="Take a Gerber ZIP from Panel Designer to the JLCPCB preview. Check dimensions, routing, solder mask and metal finish before ordering.">
+  <meta property="og:image" content="https://geosonichaze.github.io/panel-designer/screenshots/Interface%20screenshot.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../../app/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"How to order a Eurorack PCB panel from JLCPCB","description":"Take a Gerber ZIP from Panel Designer to the JLCPCB preview. Check dimensions, routing, solder mask and metal finish before ordering.","url":"https://geosonichaze.github.io/panel-designer/guides/order-a-pcb-panel/","author":{"@type":"Person","name":"GeoSonicHaze"}}</script>
+</head>
+<body class="guide">
+  <header class="masthead wrap"><a class="wordmark" href="../../">Panel Designer</a><a href="../../#guides">All guides</a></header>
+  <main class="wrap">
+    <article>
+      <p class="eyebrow">Eurorack / Field guide</p>
+      <h1>How to order a Eurorack PCB panel from JLCPCB</h1>
+      <p class="intro">Take a Gerber ZIP from Panel Designer to the JLCPCB preview. Check dimensions, routing, solder mask and metal finish before ordering.</p>
+      <section class="section">
+        <h2><span>01</span> Export the manufacturing files</h2>
+        <p>Choose FR-4, run Check and export Gerber and drill files. Open BEFORE-YOU-ORDER.txt for ordering guidance and README.txt for the job details. Keep the original ZIP intact.</p>
+      </section>
+      <section class="section">
+        <h2><span>02</span> Check the upload</h2>
+        <p>Follow the <a href="https://jlcpcb.com/help/article/instructions-for-ordering">JLCPCB ordering guide</a> to upload the fabrication archive for a bare board. Compare the detected size with your finished outline. A 12 HP design at the editor’s nominal width should read 60.96 × 128.5 mm in 3U. Stop if the size is different.</p>
+      </section>
+      <section class="section">
+        <h2><span>03</span> Match the appearance</h2>
+        <p>Choose the thickness your parts can accommodate. Match solder mask and silkscreen to the project. Exposed gold artwork needs ENIG. For HASL artwork choose the corresponding finish specified in the guide. Confirm any copper at the edge with the fabricator.</p>
+      </section>
+      <section class="section">
+        <h2><span>04</span> Review both faces</h2>
+        <p>In the viewer check every slot, LED hole and display window. Inspect the mask openings over exposed metal. If a cutout is missing or the artwork looks mirrored, resolve it with the shop before payment. Ask for <a href="https://jlcpcb.com/help/article/how-to-confirm-the-production-file">production file confirmation</a> when available.</p>
+      </section>
+      <div class="actions"><a class="button primary" href="../../app/">Open Panel Designer →</a></div>
+    </article>
+    <nav class="section" aria-label="Related guides"><h2>More guides</h2>
+      <a class="guide-link" href="../design-a-eurorack-panel/">A first panel in 8 HP ↗</a>
+      <a class="guide-link" href="../eurorack-panel-dimensions/">Dimensions and hole sizes ↗</a>
+      <a class="guide-link" href="../replacement-panel-from-photo/">Replace a panel from a photo ↗</a>
+      <a class="guide-link" href="../aluminium-vs-fr4/">Aluminium vs FR-4 ↗</a>
+      <a class="guide-link" href="../eurorack-panel-templates/">Blank panel templates ↗</a>
+    </nav>
+  </main>
+  <footer class="wrap footer"><a href="../../#privacy">Privacy</a><span>GeoSonicHaze</span></footer>
+  <script async src="../../metrics.js"></script>
+</body>
+</html>

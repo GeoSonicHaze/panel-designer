@@ -4,7 +4,14 @@
   const base = '/panel-designer/'
   const page = location.pathname.replace(/index\.html$/, '')
   if (location.origin !== 'https://geosonichaze.github.io' ||
-      ![base, base + 'hp-calculator/', base + 'app/'].includes(page) ||
+      ![base, base + 'hp-calculator/', base + 'app/',
+        base + 'guides/design-a-eurorack-panel/',
+        base + 'guides/eurorack-panel-dimensions/',
+        base + 'guides/order-a-pcb-panel/',
+        base + 'guides/replacement-panel-from-photo/',
+        base + 'guides/aluminium-vs-fr4/',
+        base + 'guides/eurorack-panel-templates/',
+      ].includes(page) ||
       navigator.globalPrivacyControl || navigator.doNotTrack === '1' || navigator.webdriver) return
   try {
     if (localStorage.getItem('skipgc') === 't') return

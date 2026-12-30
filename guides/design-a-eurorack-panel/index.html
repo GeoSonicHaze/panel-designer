@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to design a Eurorack panel | Panel Designer</title>
+  <meta name="description" content="Build an 8 HP front panel from a blank layout. Place controls, check the hardware and save a project you can edit later.">
+  <link rel="canonical" href="https://geosonichaze.github.io/panel-designer/guides/design-a-eurorack-panel/">
+  <meta property="og:url" content="https://geosonichaze.github.io/panel-designer/guides/design-a-eurorack-panel/">
+  <meta property="og:title" content="How to design a Eurorack panel">
+  <meta property="og:type" content="article">
+  <meta property="og:description" content="Build an 8 HP front panel from a blank layout. Place controls, check the hardware and save a project you can edit later.">
+  <meta property="og:image" content="https://geosonichaze.github.io/panel-designer/screenshots/Interface%20screenshot.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../../app/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"How to design a Eurorack panel","description":"Build an 8 HP front panel from a blank layout. Place controls, check the hardware and save a project you can edit later.","url":"https://geosonichaze.github.io/panel-designer/guides/design-a-eurorack-panel/","author":{"@type":"Person","name":"GeoSonicHaze"}}</script>
+</head>
+<body class="guide">
+  <header class="masthead wrap"><a class="wordmark" href="../../">Panel Designer</a><a href="../../#guides">All guides</a></header>
+  <main class="wrap">
+    <article>
+      <p class="eyebrow">Eurorack / Field guide</p>
+      <h1>How to design a Eurorack panel</h1>
+      <p class="intro">Build an 8 HP front panel from a blank layout. Place controls, check the hardware and save a project you can edit later.</p>
+      <section class="section">
+        <h2><span>01</span> Choose a starting size</h2>
+        <p>Open the <a href="../../app/?format=3U&amp;hp=8">8 HP editor</a>. A 3U layout starts at 40.64 × 128.5 mm. If you have a finished width from a drawing, use Custom Size and enter that width directly.</p>
+      </section>
+      <section class="section">
+        <h2><span>02</span> Place the hardware first</h2>
+        <p>For a simple attenuator, put a potentiometer above two jacks. Set their X centres to 20.32 mm to line them up. Try Y positions of 34, 78 and 103 mm from the top. These are example positions for a hand-wired build. For a PCB, use the actual board coordinates.</p>
+      </section>
+      <section class="section">
+        <h2><span>03</span> Make the controls readable</h2>
+        <p>Select the potentiometer and choose Add Knob Scale. Start with ticks only. Add IN and OUT to the jacks and use Jack Decoration to distinguish the output. Check that the knob skirt and jack nuts leave the labels visible.</p>
+      </section>
+      <section class="section">
+        <h2><span>04</span> Check the fit</h2>
+        <p>Run Check and inspect the panel in 3D. Save the editable JSON, then print the drilling template at 100%. Measure the print with a ruler and lay the parts over it. Keep custom font files alongside the project.</p>
+      </section>
+      <div class="actions"><a class="button primary" href="../../app/?format=3U&amp;hp=8">Start an 8 HP panel →</a></div>
+    </article>
+    <nav class="section" aria-label="Related guides"><h2>More guides</h2>
+      <a class="guide-link" href="../eurorack-panel-dimensions/">Dimensions and hole sizes ↗</a>
+      <a class="guide-link" href="../order-a-pcb-panel/">Order an FR-4 panel ↗</a>
+      <a class="guide-link" href="../replacement-panel-from-photo/">Replace a panel from a photo ↗</a>
+      <a class="guide-link" href="../aluminium-vs-fr4/">Aluminium vs FR-4 ↗</a>
+      <a class="guide-link" href="../eurorack-panel-templates/">Blank panel templates ↗</a>
+    </nav>
+  </main>
+  <footer class="wrap footer"><a href="../../#privacy">Privacy</a><span>GeoSonicHaze</span></footer>
+  <script async src="../../metrics.js"></script>
+</body>
+</html>
